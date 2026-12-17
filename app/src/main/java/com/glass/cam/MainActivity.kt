@@ -17,6 +17,7 @@ import android.widget.*
 import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts.RequestMultiplePermissions
 import androidx.camera.core.*
+import androidx.camera.core.Camera as CameraX
 import androidx.camera.core.resolutionselector.*
 import androidx.camera.extensions.*
 import androidx.camera.lifecycle.ProcessCameraProvider
@@ -33,7 +34,7 @@ class MainActivity : ComponentActivity(), SensorEventListener {
     private lateinit var count: TextView
     private var provider: ProcessCameraProvider? = null
     private var ext: ExtensionsManager? = null
-    private var camera: Camera? = null
+    private var camera: CameraX? = null
     private var photo: ImageCapture? = null
     private var video: VideoCapture<Recorder>? = null
     private var rec: Recording? = null
