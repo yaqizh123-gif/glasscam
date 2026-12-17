@@ -6,7 +6,10 @@ import android.content.ContentValues
 import android.content.pm.PackageManager.PERMISSION_GRANTED
 import android.graphics.*
 import android.graphics.drawable.GradientDrawable
-import android.hardware.*
+import android.hardware.Sensor
+import android.hardware.SensorEvent
+import android.hardware.SensorEventListener
+import android.hardware.SensorManager
 import android.os.*
 import android.provider.MediaStore
 import android.view.*
